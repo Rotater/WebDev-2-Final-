@@ -1,0 +1,11 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-height: 10%;
+}
+
+.time {
+  margin-right: 10px;
+  max-width: fit-content;
+}

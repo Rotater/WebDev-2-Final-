@@ -1,0 +1,40 @@
+<h3 *ngIf="!eventToEdit">Add Event</h3>
+<h3 *ngIf="eventToEdit">Edit Event</h3>
+
+<form (ngSubmit)="submitForm()">
+  <label>Title</label>
+  <input name="title" [(ngModel)]="title" required>
+
+  <br><br>
+
+  <label>Description</label>
+  <input name="description" [(ngModel)]="description">
+
+  <br><br>
+
+  <label>Location</label>
+  <input name="location" [(ngModel)]="location">
+
+  <br><br>
+
+  <label>Start Time</label>
+  <input type="datetime-local" name="startTime" [(ngModel)]="startTime" required>
+
+  <br><br>
+
+  <label>End Time</label>
+  <input type="datetime-local" name="endTime" [(ngModel)]="endTime" required>
+
+  <br><br>
+
+  <label>Status</label>
+  <input name="status" [(ngModel)]="status">
+
+  <br><br>
+
+  <button type="submit">Save</button>
+  <button type="button" (click)="cancel()">Cancel</button>
+  <button type="button" *ngIf="eventToEdit" (click)="deleteEvent()">Delete</button>
+</form>
+
+<hr>

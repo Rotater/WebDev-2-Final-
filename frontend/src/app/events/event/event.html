@@ -1,0 +1,31 @@
+<div class ="eventNode">
+  <h4>{{ event.title }}</h4>
+
+ <button class="edit" type="button" (click)="editEvent()">
+    Edit Event
+  </button>
+  <p *ngIf="event.location">
+    Location: {{ event.location }}
+  </p>
+
+  <p>
+    Start: {{ event.startTime | date:'MM/dd/yyyy h:mm a' }}
+  </p>
+
+  <p>
+    End: {{ event.endTime | date:'MM/dd/yyyy h:mm a' }}
+  </p>
+
+  <p *ngIf="event.status">
+    Status: {{ event.status }}
+  </p>
+
+  <p *ngIf="isOngoing()">
+    Ongoing
+  </p>
+
+ 
+  <p *ngIf="event.description">
+    Description: {{ event.description }}
+  </p>
+</div>

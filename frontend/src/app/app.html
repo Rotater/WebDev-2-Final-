@@ -1,0 +1,29 @@
+<app-header></app-header>
+
+<h2>Event Planner</h2>
+
+<button (click)="openAddForm()">Add Event</button>
+
+<app-edit-event
+  *ngIf="showForm"
+  [eventToEdit]="selectedEvent"
+  (formClosed)="closeForm()">
+</app-edit-event>
+
+<hr>
+
+
+<h3>Upcoming Events</h3>
+<app-upcoming-events-list
+  [events]="upcomingEvents"
+  (eventSelected)="openEditForm($event)">
+</app-upcoming-events-list>
+
+<hr>
+<h3>Past Events</h3>
+<app-past-events-list
+  [events]="pastEvents"
+  (eventSelected)="openEditForm($event)">
+</app-past-events-list>
+
+<app-footer></app-footer>
