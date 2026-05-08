@@ -12,14 +12,14 @@ This event planner will help users keep track of their calendars and make sure t
 
 Open 2 terminals, one for backend and one for frontend, and run the following commands:
 
-Frontend:
-npm install
+Frontend:\
+npm install \
 ng serve
 
-Backend:
-npm install
-cp .env.example .env
-npm run seed
-npm run dev
+Backend: \
+npm install \
+cp .env.example .env \
+npm run seed \
+npm run dev 
 
 Go to localhost:4200 and you will be able to see the site
