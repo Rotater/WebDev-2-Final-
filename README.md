@@ -23,3 +23,4 @@ npm run seed \
 npm run dev 
 
 Go to localhost:4200 and you will be able to see the site
+video link for Presentation https://youtu.be/AANDAaV6l60
