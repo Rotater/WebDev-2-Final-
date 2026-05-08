@@ -1,7 +1,7 @@
 // models/models.js — All Mongoose schemas defined here
 const mongoose = require('mongoose');
 
-// ── Event Schema ─────────────────────────────────────────────────────────────
+//  Event Schema 
 const eventSchema = new mongoose.Schema(
   {
     title: {
@@ -44,7 +44,7 @@ const eventSchema = new mongoose.Schema(
   }
 );
 
-// ── Virtual: determines if event is past, ongoing, or upcoming ───────────────
+//  Virtual: determines if event is past, ongoing, or upcoming 
 eventSchema.virtual('eventState').get(function () {
   const now = new Date();
   if (now > this.endTime) return 'past';
@@ -58,5 +58,5 @@ eventSchema.set('toObject', { virtuals: true });
 
 const Event = mongoose.model('Event', eventSchema);
 
-// ── Export all models ─────────────────────────────────────────────────────────
+//  Export all models 
 module.exports = { Event };

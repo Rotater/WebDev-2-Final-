@@ -10,7 +10,7 @@ const hoursFromNow = (h) => new Date(now.getTime() + h * 60 * 60 * 1000);
 const daysFromNow  = (d) => hoursFromNow(d * 24);
 
 const seedEvents = [
-  // ── Past Events ────────────────────────────────────────────────────────────
+  //  Past Events 
   {
     title: 'Team Kickoff Meeting',
     description: 'Initial team sync to align on the project scope and timeline.',
@@ -36,7 +36,7 @@ const seedEvents = [
     status: 'going',
   },
 
-  // ── Ongoing Event (starts before now, ends after now) ─────────────────────
+  //  Ongoing Event (starts before now, ends after now) 
   {
     title: 'Study Hall Session',
     description: 'Open collaborative coding and studying session.',
@@ -46,7 +46,7 @@ const seedEvents = [
     status: 'going',
   },
 
-  // ── Upcoming Events ────────────────────────────────────────────────────────
+  //  Upcoming Events 
   {
     title: 'Frontend Sprint Review',
     description: 'Demo of Angular components built this sprint.',

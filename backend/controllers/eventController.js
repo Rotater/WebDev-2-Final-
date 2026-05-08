@@ -1,7 +1,7 @@
 // controllers/eventController.js — CRUD logic for Events
 const { Event } = require('../models/models');
 
-// ── GET /api/events ──────────────────────────────────────────────────────────
+//  GET /api/events 
 // Returns all events sorted by startTime ascending
 const getAllEvents = async (req, res) => {
   try {
@@ -12,7 +12,7 @@ const getAllEvents = async (req, res) => {
   }
 };
 
-// ── GET /api/events/upcoming ─────────────────────────────────────────────────
+//  GET /api/events/upcoming 
 // Returns events whose endTime is in the future, sorted by startTime
 const getUpcomingEvents = async (req, res) => {
   try {
@@ -24,7 +24,7 @@ const getUpcomingEvents = async (req, res) => {
   }
 };
 
-// ── GET /api/events/past ─────────────────────────────────────────────────────
+//  GET /api/events/past 
 // Returns events whose endTime has already passed, sorted by startTime descending
 const getPastEvents = async (req, res) => {
   try {
@@ -36,7 +36,7 @@ const getPastEvents = async (req, res) => {
   }
 };
 
-// ── GET /api/events/:id ──────────────────────────────────────────────────────
+//  GET /api/events/:id 
 // Returns a single event by its MongoDB _id
 const getEventById = async (req, res) => {
   try {
@@ -50,7 +50,7 @@ const getEventById = async (req, res) => {
   }
 };
 
-// ── POST /api/events ─────────────────────────────────────────────────────────
+//  POST /api/events 
 // Creates a new event
 const createEvent = async (req, res) => {
   try {
@@ -75,7 +75,7 @@ const createEvent = async (req, res) => {
   }
 };
 
-// ── PUT /api/events/:id ──────────────────────────────────────────────────────
+//  PUT /api/events/:id 
 // Updates an existing event by its MongoDB _id
 const updateEvent = async (req, res) => {
   try {
@@ -107,7 +107,7 @@ const updateEvent = async (req, res) => {
   }
 };
 
-// ── DELETE /api/events/:id ───────────────────────────────────────────────────
+//  DELETE /api/events/:id 
 // Deletes an event by its MongoDB _id
 const deleteEvent = async (req, res) => {
   try {

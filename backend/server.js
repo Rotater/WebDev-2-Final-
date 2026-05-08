@@ -4,7 +4,7 @@ const http = require('http');
 const app = require('./app');
 const mongoose = require('mongoose');
  
-// ── Port Normalization ──────────────────────────────────────────────────────
+//  Port Normalization 
 function normalizePort(val) {
   const port = parseInt(val, 10);
   if (isNaN(port)) return val;   // named pipe
@@ -15,7 +15,7 @@ function normalizePort(val) {
 const port = normalizePort(process.env.PORT || '3000');
 app.set('port', port);
  
-// ── MongoDB Connection ──────────────────────────────────────────────────────
+//  MongoDB Connection 
 mongoose
   .connect(process.env.MONGO_URI)
   .then(() => {
@@ -27,10 +27,10 @@ mongoose
     process.exit(1);
   });
  
-// ── HTTP Server ─────────────────────────────────────────────────────────────
+//  HTTP Server 
 const server = http.createServer(app);
  
-// ── Event Listeners ─────────────────────────────────────────────────────────
+//  Event Listeners 
 server.on('error', onError);
 server.on('listening', onListening);
  
